@@ -1,0 +1,1031 @@
+{
+  "seoul:2026-03-12": {
+    "city": "seoul",
+    "date": "2026-03-12",
+    "consensus_temp": 11.0,
+    "confidence": 100,
+    "volume": "$369K"
+  },
+  "nyc:2026-03-12": {
+    "city": "nyc",
+    "date": "2026-03-12",
+    "consensus_temp": 13.6,
+    "confidence": 99,
+    "volume": "$268K"
+  },
+  "london:2026-03-12": {
+    "city": "london",
+    "date": "2026-03-12",
+    "consensus_temp": 12.0,
+    "confidence": 91,
+    "volume": "$175K"
+  },
+  "miami:2026-03-12": {
+    "city": "miami",
+    "date": "2026-03-12",
+    "consensus_temp": 30.3,
+    "confidence": 43,
+    "volume": "$165K"
+  },
+  "seattle:2026-03-12": {
+    "city": "seattle",
+    "date": "2026-03-12",
+    "consensus_temp": 8.1,
+    "confidence": 99,
+    "volume": "$136K"
+  },
+  "ankara:2026-03-12": {
+    "city": "ankara",
+    "date": "2026-03-12",
+    "consensus_temp": 14.0,
+    "confidence": 100,
+    "volume": "$140K"
+  },
+  "tokyo:2026-03-12": {
+    "city": "tokyo",
+    "date": "2026-03-12",
+    "consensus_temp": 12.0,
+    "confidence": 100,
+    "volume": "$103K"
+  },
+  "toronto:2026-03-12": {
+    "city": "toronto",
+    "date": "2026-03-12",
+    "consensus_temp": 2.0,
+    "confidence": 60,
+    "volume": "$130K"
+  },
+  "paris:2026-03-12": {
+    "city": "paris",
+    "date": "2026-03-12",
+    "consensus_temp": 13.0,
+    "confidence": 99,
+    "volume": "$114K"
+  },
+  "seoul:2026-03-13": {
+    "city": "seoul",
+    "date": "2026-03-13",
+    "consensus_temp": 10.0,
+    "confidence": 48,
+    "volume": "$51K"
+  },
+  "nyc:2026-03-13": {
+    "city": "nyc",
+    "date": "2026-03-13",
+    "consensus_temp": 7.0,
+    "confidence": 31,
+    "volume": "$33K"
+  },
+  "london:2026-03-13": {
+    "city": "london",
+    "date": "2026-03-13",
+    "consensus_temp": 12.0,
+    "confidence": 65,
+    "volume": "$70K"
+  },
+  "miami:2026-03-13": {
+    "city": "miami",
+    "date": "2026-03-13",
+    "consensus_temp": 27.0,
+    "confidence": 52,
+    "volume": "$33K"
+  },
+  "seattle:2026-03-13": {
+    "city": "seattle",
+    "date": "2026-03-13",
+    "consensus_temp": 4.7,
+    "confidence": 48,
+    "volume": "$30K"
+  },
+  "ankara:2026-03-13": {
+    "city": "ankara",
+    "date": "2026-03-13",
+    "consensus_temp": 14.0,
+    "confidence": 55,
+    "volume": "$29K"
+  },
+  "tokyo:2026-03-13": {
+    "city": "tokyo",
+    "date": "2026-03-13",
+    "consensus_temp": 10.0,
+    "confidence": 44,
+    "volume": "$23K"
+  },
+  "toronto:2026-03-13": {
+    "city": "toronto",
+    "date": "2026-03-13",
+    "consensus_temp": 3.0,
+    "confidence": 50,
+    "volume": "$27K"
+  },
+  "paris:2026-03-13": {
+    "city": "paris",
+    "date": "2026-03-13",
+    "consensus_temp": 11.0,
+    "confidence": 49,
+    "volume": "$28K"
+  },
+  "hongkong:2026-03-13": {
+    "city": "hongkong",
+    "date": "2026-03-13",
+    "consensus_temp": 21.0,
+    "confidence": 53,
+    "volume": "$33K"
+  },
+  "shanghai:2026-03-13": {
+    "city": "shanghai",
+    "date": "2026-03-13",
+    "consensus_temp": 13.0,
+    "confidence": 42,
+    "volume": "$57K"
+  },
+  "seoul:2026-03-19": {
+    "city": "seoul",
+    "date": "2026-03-19",
+    "consensus_temp": 8.6,
+    "confidence": 11.1,
+    "volume": null
+  },
+  "london:2026-03-19": {
+    "city": "london",
+    "date": "2026-03-19",
+    "consensus_temp": 16.1,
+    "confidence": 11.2,
+    "volume": null
+  },
+  "miami:2026-03-19": {
+    "city": "miami",
+    "date": "2026-03-19",
+    "consensus_temp": 24.1,
+    "confidence": 11.1,
+    "volume": null
+  },
+  "seattle:2026-03-19": {
+    "city": "seattle",
+    "date": "2026-03-19",
+    "consensus_temp": 13.1,
+    "confidence": 11.5,
+    "volume": null
+  },
+  "ankara:2026-03-19": {
+    "city": "ankara",
+    "date": "2026-03-19",
+    "consensus_temp": 9.9,
+    "confidence": 8.8,
+    "volume": null
+  },
+  "tokyo:2026-03-19": {
+    "city": "tokyo",
+    "date": "2026-03-19",
+    "consensus_temp": 16.9,
+    "confidence": 11.0,
+    "volume": null
+  },
+  "toronto:2026-03-19": {
+    "city": "toronto",
+    "date": "2026-03-19",
+    "consensus_temp": 5.1,
+    "confidence": 10.3,
+    "volume": null
+  },
+  "paris:2026-03-19": {
+    "city": "paris",
+    "date": "2026-03-19",
+    "consensus_temp": 16.7,
+    "confidence": 11.2,
+    "volume": null
+  },
+  "hongkong:2026-03-19": {
+    "city": "hongkong",
+    "date": "2026-03-19",
+    "consensus_temp": 25.8,
+    "confidence": 10.4,
+    "volume": null
+  },
+  "shanghai:2026-03-19": {
+    "city": "shanghai",
+    "date": "2026-03-19",
+    "consensus_temp": 11.9,
+    "confidence": 11.1,
+    "volume": null
+  },
+  "seoul:2026-03-21": {
+    "city": "seoul",
+    "date": "2026-03-21",
+    "consensus_temp": 11.0,
+    "confidence": 10.5,
+    "volume": null
+  },
+  "london:2026-03-21": {
+    "city": "london",
+    "date": "2026-03-21",
+    "consensus_temp": 13.5,
+    "confidence": 11.1,
+    "volume": null
+  },
+  "miami:2026-03-21": {
+    "city": "miami",
+    "date": "2026-03-21",
+    "consensus_temp": 25.8,
+    "confidence": 10.9,
+    "volume": null
+  },
+  "seattle:2026-03-21": {
+    "city": "seattle",
+    "date": "2026-03-21",
+    "consensus_temp": 9.8,
+    "confidence": 11.1,
+    "volume": null
+  },
+  "ankara:2026-03-21": {
+    "city": "ankara",
+    "date": "2026-03-21",
+    "consensus_temp": 10.2,
+    "confidence": 10.9,
+    "volume": null
+  },
+  "tokyo:2026-03-21": {
+    "city": "tokyo",
+    "date": "2026-03-21",
+    "consensus_temp": 15.0,
+    "confidence": 10.6,
+    "volume": null
+  },
+  "toronto:2026-03-21": {
+    "city": "toronto",
+    "date": "2026-03-21",
+    "consensus_temp": 4.1,
+    "confidence": 6.5,
+    "volume": null
+  },
+  "paris:2026-03-21": {
+    "city": "paris",
+    "date": "2026-03-21",
+    "consensus_temp": 16.1,
+    "confidence": 8.8,
+    "volume": null
+  },
+  "hongkong:2026-03-21": {
+    "city": "hongkong",
+    "date": "2026-03-21",
+    "consensus_temp": 24.3,
+    "confidence": 11.1,
+    "volume": null
+  },
+  "shanghai:2026-03-21": {
+    "city": "shanghai",
+    "date": "2026-03-21",
+    "consensus_temp": 15.2,
+    "confidence": 11.3,
+    "volume": null
+  },
+  "seoul:2026-03-22": {
+    "city": "seoul",
+    "date": "2026-03-22",
+    "consensus_temp": 12.2,
+    "confidence": 6.2,
+    "volume": null
+  },
+  "london:2026-03-22": {
+    "city": "london",
+    "date": "2026-03-22",
+    "consensus_temp": 13.3,
+    "confidence": 10.9,
+    "volume": null
+  },
+  "miami:2026-03-22": {
+    "city": "miami",
+    "date": "2026-03-22",
+    "consensus_temp": 27.0,
+    "confidence": 11.2,
+    "volume": null
+  },
+  "seattle:2026-03-22": {
+    "city": "seattle",
+    "date": "2026-03-22",
+    "consensus_temp": 11.3,
+    "confidence": 11.3,
+    "volume": null
+  },
+  "ankara:2026-03-22": {
+    "city": "ankara",
+    "date": "2026-03-22",
+    "consensus_temp": 11.2,
+    "confidence": 11.3,
+    "volume": null
+  },
+  "tokyo:2026-03-22": {
+    "city": "tokyo",
+    "date": "2026-03-22",
+    "consensus_temp": 16.0,
+    "confidence": 11.6,
+    "volume": null
+  },
+  "paris:2026-03-22": {
+    "city": "paris",
+    "date": "2026-03-22",
+    "consensus_temp": 14.6,
+    "confidence": 11.5,
+    "volume": null
+  },
+  "hongkong:2026-03-22": {
+    "city": "hongkong",
+    "date": "2026-03-22",
+    "consensus_temp": 24.4,
+    "confidence": 11.0,
+    "volume": null
+  },
+  "shanghai:2026-03-22": {
+    "city": "shanghai",
+    "date": "2026-03-22",
+    "consensus_temp": 18.0,
+    "confidence": 10.5,
+    "volume": null
+  },
+  "seoul:2026-03-23": {
+    "city": "seoul",
+    "date": "2026-03-23",
+    "consensus_temp": 14.4,
+    "confidence": 4.5,
+    "volume": null
+  },
+  "london:2026-03-23": {
+    "city": "london",
+    "date": "2026-03-23",
+    "consensus_temp": 14.7,
+    "confidence": 11.1,
+    "volume": null
+  },
+  "miami:2026-03-23": {
+    "city": "miami",
+    "date": "2026-03-23",
+    "consensus_temp": 27.9,
+    "confidence": 11.3,
+    "volume": null
+  },
+  "seattle:2026-03-23": {
+    "city": "seattle",
+    "date": "2026-03-23",
+    "consensus_temp": 10.6,
+    "confidence": 10.7,
+    "volume": null
+  },
+  "ankara:2026-03-23": {
+    "city": "ankara",
+    "date": "2026-03-23",
+    "consensus_temp": 11.5,
+    "confidence": 10.6,
+    "volume": null
+  },
+  "tokyo:2026-03-23": {
+    "city": "tokyo",
+    "date": "2026-03-23",
+    "consensus_temp": 13.9,
+    "confidence": 11.3,
+    "volume": null
+  },
+  "toronto:2026-03-23": {
+    "city": "toronto",
+    "date": "2026-03-23",
+    "consensus_temp": 2.5,
+    "confidence": 10.8,
+    "volume": null
+  },
+  "paris:2026-03-23": {
+    "city": "paris",
+    "date": "2026-03-23",
+    "consensus_temp": 16.4,
+    "confidence": 11.2,
+    "volume": null
+  },
+  "hongkong:2026-03-23": {
+    "city": "hongkong",
+    "date": "2026-03-23",
+    "consensus_temp": 25.9,
+    "confidence": 10.9,
+    "volume": null
+  },
+  "shanghai:2026-03-23": {
+    "city": "shanghai",
+    "date": "2026-03-23",
+    "consensus_temp": 15.3,
+    "confidence": 11.1,
+    "volume": null
+  },
+  "seoul:2026-03-24": {
+    "city": "seoul",
+    "date": "2026-03-24",
+    "consensus_temp": 13.2,
+    "confidence": 7.4,
+    "volume": null
+  },
+  "miami:2026-03-24": {
+    "city": "miami",
+    "date": "2026-03-24",
+    "consensus_temp": 28.1,
+    "confidence": 10.8,
+    "volume": null
+  },
+  "seattle:2026-03-24": {
+    "city": "seattle",
+    "date": "2026-03-24",
+    "consensus_temp": 10.4,
+    "confidence": 6.6,
+    "volume": null
+  },
+  "ankara:2026-03-24": {
+    "city": "ankara",
+    "date": "2026-03-24",
+    "consensus_temp": 11.1,
+    "confidence": 11.8,
+    "volume": null
+  },
+  "tokyo:2026-03-24": {
+    "city": "tokyo",
+    "date": "2026-03-24",
+    "consensus_temp": 16.3,
+    "confidence": 12.2,
+    "volume": null
+  },
+  "toronto:2026-03-24": {
+    "city": "toronto",
+    "date": "2026-03-24",
+    "consensus_temp": 3.9,
+    "confidence": 6.9,
+    "volume": null
+  },
+  "paris:2026-03-24": {
+    "city": "paris",
+    "date": "2026-03-24",
+    "consensus_temp": 17.6,
+    "confidence": 12.1,
+    "volume": null
+  },
+  "hongkong:2026-03-24": {
+    "city": "hongkong",
+    "date": "2026-03-24",
+    "consensus_temp": 25.7,
+    "confidence": 10.8,
+    "volume": null
+  },
+  "shanghai:2026-03-24": {
+    "city": "shanghai",
+    "date": "2026-03-24",
+    "consensus_temp": 13.2,
+    "confidence": 11.8,
+    "volume": null
+  },
+  "london:2026-03-24": {
+    "city": "london",
+    "date": "2026-03-24",
+    "consensus_temp": 14.4,
+    "confidence": 11.2,
+    "volume": null
+  },
+  "seoul:2026-03-25": {
+    "city": "seoul",
+    "date": "2026-03-25",
+    "consensus_temp": 13.4,
+    "confidence": 5.0,
+    "volume": null
+  },
+  "london:2026-03-25": {
+    "city": "london",
+    "date": "2026-03-25",
+    "consensus_temp": 9.5,
+    "confidence": 11.1,
+    "volume": null
+  },
+  "miami:2026-03-25": {
+    "city": "miami",
+    "date": "2026-03-25",
+    "consensus_temp": 27.4,
+    "confidence": 11.1,
+    "volume": null
+  },
+  "seattle:2026-03-25": {
+    "city": "seattle",
+    "date": "2026-03-25",
+    "consensus_temp": 9.7,
+    "confidence": 11.3,
+    "volume": null
+  },
+  "ankara:2026-03-25": {
+    "city": "ankara",
+    "date": "2026-03-25",
+    "consensus_temp": 11.8,
+    "confidence": 11.0,
+    "volume": null
+  },
+  "tokyo:2026-03-25": {
+    "city": "tokyo",
+    "date": "2026-03-25",
+    "consensus_temp": 14.6,
+    "confidence": 10.4,
+    "volume": null
+  },
+  "toronto:2026-03-25": {
+    "city": "toronto",
+    "date": "2026-03-25",
+    "consensus_temp": 5.9,
+    "confidence": 11.5,
+    "volume": null
+  },
+  "paris:2026-03-25": {
+    "city": "paris",
+    "date": "2026-03-25",
+    "consensus_temp": 11.1,
+    "confidence": 11.4,
+    "volume": null
+  },
+  "hongkong:2026-03-25": {
+    "city": "hongkong",
+    "date": "2026-03-25",
+    "consensus_temp": 26.2,
+    "confidence": 3.8,
+    "volume": null
+  },
+  "shanghai:2026-03-25": {
+    "city": "shanghai",
+    "date": "2026-03-25",
+    "consensus_temp": 17.5,
+    "confidence": 11.1,
+    "volume": null
+  },
+  "seoul:2026-03-26": {
+    "city": "seoul",
+    "date": "2026-03-26",
+    "consensus_temp": 13.1,
+    "confidence": 10.8,
+    "volume": null
+  },
+  "london:2026-03-26": {
+    "city": "london",
+    "date": "2026-03-26",
+    "consensus_temp": 10.3,
+    "confidence": 11.1,
+    "volume": null
+  },
+  "miami:2026-03-26": {
+    "city": "miami",
+    "date": "2026-03-26",
+    "consensus_temp": 27.5,
+    "confidence": 10.6,
+    "volume": null
+  },
+  "seattle:2026-03-26": {
+    "city": "seattle",
+    "date": "2026-03-26",
+    "consensus_temp": 11.2,
+    "confidence": 10.8,
+    "volume": null
+  },
+  "ankara:2026-03-26": {
+    "city": "ankara",
+    "date": "2026-03-26",
+    "consensus_temp": 12.8,
+    "confidence": 11.2,
+    "volume": null
+  },
+  "tokyo:2026-03-26": {
+    "city": "tokyo",
+    "date": "2026-03-26",
+    "consensus_temp": 12.8,
+    "confidence": 11.2,
+    "volume": null
+  },
+  "toronto:2026-03-26": {
+    "city": "toronto",
+    "date": "2026-03-26",
+    "consensus_temp": 11.8,
+    "confidence": 10.5,
+    "volume": null
+  },
+  "paris:2026-03-26": {
+    "city": "paris",
+    "date": "2026-03-26",
+    "consensus_temp": 9.6,
+    "confidence": 10.9,
+    "volume": null
+  },
+  "hongkong:2026-03-26": {
+    "city": "hongkong",
+    "date": "2026-03-26",
+    "consensus_temp": 26.0,
+    "confidence": 10.9,
+    "volume": null
+  },
+  "shanghai:2026-03-26": {
+    "city": "shanghai",
+    "date": "2026-03-26",
+    "consensus_temp": 17.1,
+    "confidence": 11.4,
+    "volume": null
+  },
+  "seoul:2026-04-03": {
+    "city": "seoul",
+    "date": "2026-04-03",
+    "consensus_temp": 16.6,
+    "confidence": 10.4,
+    "volume": null
+  },
+  "london:2026-04-03": {
+    "city": "london",
+    "date": "2026-04-03",
+    "consensus_temp": 15.1,
+    "confidence": 10.1,
+    "volume": null
+  },
+  "miami:2026-04-03": {
+    "city": "miami",
+    "date": "2026-04-03",
+    "consensus_temp": 27.6,
+    "confidence": 11.1,
+    "volume": null
+  },
+  "seattle:2026-04-03": {
+    "city": "seattle",
+    "date": "2026-04-03",
+    "consensus_temp": 13.5,
+    "confidence": 11.0,
+    "volume": null
+  },
+  "ankara:2026-04-03": {
+    "city": "ankara",
+    "date": "2026-04-03",
+    "consensus_temp": 12.3,
+    "confidence": 11.8,
+    "volume": null
+  },
+  "tokyo:2026-04-03": {
+    "city": "tokyo",
+    "date": "2026-04-03",
+    "consensus_temp": 18.2,
+    "confidence": 11.3,
+    "volume": null
+  },
+  "paris:2026-04-03": {
+    "city": "paris",
+    "date": "2026-04-03",
+    "consensus_temp": 12.7,
+    "confidence": 12.0,
+    "volume": null
+  },
+  "hongkong:2026-04-03": {
+    "city": "hongkong",
+    "date": "2026-04-03",
+    "consensus_temp": 26.4,
+    "confidence": 11.7,
+    "volume": null
+  },
+  "shanghai:2026-04-03": {
+    "city": "shanghai",
+    "date": "2026-04-03",
+    "consensus_temp": 16.3,
+    "confidence": 11.6,
+    "volume": null
+  },
+  "seoul:2026-04-04": {
+    "city": "seoul",
+    "date": "2026-04-04",
+    "consensus_temp": 13.5,
+    "confidence": 11.4,
+    "volume": null
+  },
+  "london:2026-04-04": {
+    "city": "london",
+    "date": "2026-04-04",
+    "consensus_temp": 14.9,
+    "confidence": 10.2,
+    "volume": null
+  },
+  "miami:2026-04-04": {
+    "city": "miami",
+    "date": "2026-04-04",
+    "consensus_temp": 27.2,
+    "confidence": 11.7,
+    "volume": null
+  },
+  "seattle:2026-04-04": {
+    "city": "seattle",
+    "date": "2026-04-04",
+    "consensus_temp": 16.2,
+    "confidence": 11.2,
+    "volume": null
+  },
+  "tokyo:2026-04-04": {
+    "city": "tokyo",
+    "date": "2026-04-04",
+    "consensus_temp": 17.4,
+    "confidence": 11.6,
+    "volume": null
+  },
+  "toronto:2026-04-04": {
+    "city": "toronto",
+    "date": "2026-04-04",
+    "consensus_temp": 8.4,
+    "confidence": 8.1,
+    "volume": null
+  },
+  "paris:2026-04-04": {
+    "city": "paris",
+    "date": "2026-04-04",
+    "consensus_temp": 15.6,
+    "confidence": 5.6,
+    "volume": null
+  },
+  "shanghai:2026-04-04": {
+    "city": "shanghai",
+    "date": "2026-04-04",
+    "consensus_temp": 20.9,
+    "confidence": 11.1,
+    "volume": null
+  },
+  "hongkong:2026-04-04": {
+    "city": "hongkong",
+    "date": "2026-04-04",
+    "consensus_temp": 25.6,
+    "confidence": 9.8,
+    "volume": null
+  },
+  "seoul:2026-04-05": {
+    "city": "seoul",
+    "date": "2026-04-05",
+    "consensus_temp": 13.6,
+    "confidence": 7.6,
+    "volume": null
+  },
+  "london:2026-04-05": {
+    "city": "london",
+    "date": "2026-04-05",
+    "consensus_temp": 13.2,
+    "confidence": 11.2,
+    "volume": null
+  },
+  "miami:2026-04-05": {
+    "city": "miami",
+    "date": "2026-04-05",
+    "consensus_temp": 27.4,
+    "confidence": 11.6,
+    "volume": null
+  },
+  "seattle:2026-04-05": {
+    "city": "seattle",
+    "date": "2026-04-05",
+    "consensus_temp": 18.1,
+    "confidence": 11.0,
+    "volume": null
+  },
+  "ankara:2026-04-05": {
+    "city": "ankara",
+    "date": "2026-04-05",
+    "consensus_temp": 14.7,
+    "confidence": 10.3,
+    "volume": null
+  },
+  "tokyo:2026-04-05": {
+    "city": "tokyo",
+    "date": "2026-04-05",
+    "consensus_temp": 21.6,
+    "confidence": 4.6,
+    "volume": null
+  },
+  "toronto:2026-04-05": {
+    "city": "toronto",
+    "date": "2026-04-05",
+    "consensus_temp": 9.0,
+    "confidence": 10.3,
+    "volume": null
+  },
+  "paris:2026-04-05": {
+    "city": "paris",
+    "date": "2026-04-05",
+    "consensus_temp": 14.7,
+    "confidence": 11.2,
+    "volume": null
+  },
+  "hongkong:2026-04-05": {
+    "city": "hongkong",
+    "date": "2026-04-05",
+    "consensus_temp": 26.0,
+    "confidence": 12.0,
+    "volume": null
+  },
+  "shanghai:2026-04-05": {
+    "city": "shanghai",
+    "date": "2026-04-05",
+    "consensus_temp": 24.3,
+    "confidence": 11.6,
+    "volume": null
+  },
+  "seoul:2026-04-06": {
+    "city": "seoul",
+    "date": "2026-04-06",
+    "consensus_temp": 12.9,
+    "confidence": 11.0,
+    "volume": null
+  },
+  "london:2026-04-06": {
+    "city": "london",
+    "date": "2026-04-06",
+    "consensus_temp": 14.6,
+    "confidence": 11.4,
+    "volume": null
+  },
+  "miami:2026-04-06": {
+    "city": "miami",
+    "date": "2026-04-06",
+    "consensus_temp": 28.2,
+    "confidence": 11.4,
+    "volume": null
+  },
+  "seattle:2026-04-06": {
+    "city": "seattle",
+    "date": "2026-04-06",
+    "consensus_temp": 20.7,
+    "confidence": 11.4,
+    "volume": null
+  },
+  "ankara:2026-04-06": {
+    "city": "ankara",
+    "date": "2026-04-06",
+    "consensus_temp": 15.5,
+    "confidence": 11.4,
+    "volume": null
+  },
+  "tokyo:2026-04-06": {
+    "city": "tokyo",
+    "date": "2026-04-06",
+    "consensus_temp": 21.2,
+    "confidence": 8.8,
+    "volume": null
+  },
+  "toronto:2026-04-06": {
+    "city": "toronto",
+    "date": "2026-04-06",
+    "consensus_temp": 6.2,
+    "confidence": 11.2,
+    "volume": null
+  },
+  "paris:2026-04-06": {
+    "city": "paris",
+    "date": "2026-04-06",
+    "consensus_temp": 16.6,
+    "confidence": 10.9,
+    "volume": null
+  },
+  "hongkong:2026-04-06": {
+    "city": "hongkong",
+    "date": "2026-04-06",
+    "consensus_temp": 27.3,
+    "confidence": 11.7,
+    "volume": null
+  },
+  "shanghai:2026-04-06": {
+    "city": "shanghai",
+    "date": "2026-04-06",
+    "consensus_temp": 23.7,
+    "confidence": 11.4,
+    "volume": null
+  },
+  "seoul:2026-04-07": {
+    "city": "seoul",
+    "date": "2026-04-07",
+    "consensus_temp": 11.9,
+    "confidence": 9.3,
+    "volume": null
+  },
+  "london:2026-04-07": {
+    "city": "london",
+    "date": "2026-04-07",
+    "consensus_temp": 19.0,
+    "confidence": 10.9,
+    "volume": null
+  },
+  "miami:2026-04-07": {
+    "city": "miami",
+    "date": "2026-04-07",
+    "consensus_temp": 26.4,
+    "confidence": 10.3,
+    "volume": null
+  },
+  "seattle:2026-04-07": {
+    "city": "seattle",
+    "date": "2026-04-07",
+    "consensus_temp": 13.5,
+    "confidence": 10.0,
+    "volume": null
+  },
+  "ankara:2026-04-07": {
+    "city": "ankara",
+    "date": "2026-04-07",
+    "consensus_temp": 16.8,
+    "confidence": 11.7,
+    "volume": null
+  },
+  "tokyo:2026-04-07": {
+    "city": "tokyo",
+    "date": "2026-04-07",
+    "consensus_temp": 18.0,
+    "confidence": 11.4,
+    "volume": null
+  },
+  "toronto:2026-04-07": {
+    "city": "toronto",
+    "date": "2026-04-07",
+    "consensus_temp": 1.5,
+    "confidence": 12.1,
+    "volume": null
+  },
+  "paris:2026-04-07": {
+    "city": "paris",
+    "date": "2026-04-07",
+    "consensus_temp": 22.5,
+    "confidence": 11.5,
+    "volume": null
+  },
+  "hongkong:2026-04-07": {
+    "city": "hongkong",
+    "date": "2026-04-07",
+    "consensus_temp": 28.3,
+    "confidence": 10.0,
+    "volume": null
+  },
+  "shanghai:2026-04-07": {
+    "city": "shanghai",
+    "date": "2026-04-07",
+    "consensus_temp": 17.6,
+    "confidence": 10.5,
+    "volume": null
+  },
+  "seoul:2026-04-08": {
+    "city": "seoul",
+    "date": "2026-04-08",
+    "consensus_temp": 12.1,
+    "confidence": 10.1,
+    "volume": null
+  },
+  "london:2026-04-08": {
+    "city": "london",
+    "date": "2026-04-08",
+    "consensus_temp": 22.0,
+    "confidence": 5.0,
+    "volume": null
+  },
+  "miami:2026-04-08": {
+    "city": "miami",
+    "date": "2026-04-08",
+    "consensus_temp": 26.3,
+    "confidence": 11.9,
+    "volume": null
+  },
+  "seattle:2026-04-08": {
+    "city": "seattle",
+    "date": "2026-04-08",
+    "consensus_temp": 15.4,
+    "confidence": 11.5,
+    "volume": null
+  },
+  "ankara:2026-04-08": {
+    "city": "ankara",
+    "date": "2026-04-08",
+    "consensus_temp": 10.1,
+    "confidence": 8.8,
+    "volume": null
+  },
+  "tokyo:2026-04-08": {
+    "city": "tokyo",
+    "date": "2026-04-08",
+    "consensus_temp": 17.4,
+    "confidence": 11.2,
+    "volume": null
+  },
+  "toronto:2026-04-08": {
+    "city": "toronto",
+    "date": "2026-04-08",
+    "consensus_temp": 5.9,
+    "confidence": 11.7,
+    "volume": null
+  },
+  "paris:2026-04-08": {
+    "city": "paris",
+    "date": "2026-04-08",
+    "consensus_temp": 23.6,
+    "confidence": 11.8,
+    "volume": null
+  },
+  "hongkong:2026-04-08": {
+    "city": "hongkong",
+    "date": "2026-04-08",
+    "consensus_temp": 26.2,
+    "confidence": 11.4,
+    "volume": null
+  },
+  "shanghai:2026-04-08": {
+    "city": "shanghai",
+    "date": "2026-04-08",
+    "consensus_temp": 17.2,
+    "confidence": 10.6,
+    "volume": null
+  }
+}

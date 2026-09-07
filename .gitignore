@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.*
+*.env
+*私钥*
+node_modules/
+dist/
+build/
+venv/\.venv/
+__pycache__/

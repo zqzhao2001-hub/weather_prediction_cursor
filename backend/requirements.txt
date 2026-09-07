@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+requests
+scikit-learn
+pandas
+numpy
+python-dateutil
+joblib
+pydantic

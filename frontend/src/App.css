@@ -1,0 +1,366 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 16px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.title-group h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 2px;
+}
+
+.message-bar {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: rgba(102, 126, 234, 0.15);
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: #a8b4ff;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ═══════════ 城市选择栏 ═══════════ */
+.city-bar {
+  background: rgba(255, 255, 255, 0.03);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 0 40px;
+  overflow-x: auto;
+}
+
+.city-bar-inner {
+  display: flex;
+  gap: 0;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.city-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 14px 22px 12px;
+  border: none;
+  background: transparent;
+  color: #777;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.city-tab::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  transition: width 0.25s;
+}
+
+.city-tab:hover {
+  color: #bbb;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.city-tab.active {
+  color: #fff;
+}
+
+.city-tab.active::after {
+  width: 70%;
+}
+
+.city-tab-name {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.city-tab-en {
+  font-size: 0.65rem;
+  font-weight: 400;
+  opacity: 0.5;
+  margin-top: 2px;
+}
+
+.city-tab-time {
+  font-size: 0.58rem;
+  font-weight: 400;
+  color: #81d4fa;
+  opacity: 0.7;
+  margin-top: 1px;
+}
+
+.city-tab.active .city-tab-time {
+  opacity: 1;
+}
+
+/* ═══════════ 城市信息摘要 ═══════════ */
+.city-hero {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.08), rgba(118, 75, 162, 0.06));
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 20px 40px;
+}
+
+.city-hero-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.city-hero-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #e0e0e0;
+  margin: 0;
+}
+
+.city-hero-en {
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: #666;
+  margin-left: 8px;
+}
+
+.city-hero-tz {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: #81d4fa;
+  background: rgba(129, 212, 250, 0.1);
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-left: 10px;
+  vertical-align: middle;
+}
+
+.city-hero-climate {
+  font-size: 0.75rem;
+  color: #666;
+  margin-top: 4px;
+}
+
+.city-hero-stats {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.hero-stat {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.hero-stat em {
+  font-style: normal;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.hero-stat-sep {
+  color: #444;
+  font-size: 0.7rem;
+}
+
+.hero-temp {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.hero-temp-label {
+  font-size: 0.75rem;
+  color: #888;
+  margin-bottom: 2px;
+}
+
+.hero-temp-value {
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #f093fb, #f5576c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ═══════════ Tab 导航 ═══════════ */
+.tab-nav {
+  display: flex;
+  gap: 4px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 12px 40px 0;
+}
+
+.tab-btn {
+  padding: 9px 20px;
+  border: none;
+  background: transparent;
+  color: #888;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 8px 8px 0 0;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.tab-btn:hover {
+  color: #bbb;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.tab-btn.active {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  border-bottom: 2px solid #667eea;
+}
+
+/* ═══════════ 主内容区 ═══════════ */
+.main-content {
+  flex: 1;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px 40px;
+  width: 100%;
+}
+
+.section {
+  margin-bottom: 32px;
+}
+
+.section-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #ccc;
+}
+
+.prediction-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 16px;
+}
+
+.empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 48px 20px;
+  color: #666;
+  font-size: 0.95rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
+  border: 1px dashed rgba(255, 255, 255, 0.1);
+}
+
+/* ═══════════ 按钮 ═══════════ */
+.btn {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover:not(:disabled) {
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ccc;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+/* ═══════════ 页脚 ═══════════ */
+.app-footer {
+  text-align: center;
+  padding: 24px 40px;
+  color: #555;
+  font-size: 0.8rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.app-footer a {
+  color: #667eea;
+  text-decoration: none;
+}
+
+.app-footer a:hover {
+  text-decoration: underline;
+}
+
+/* ═══════════ 响应式 ═══════════ */
+@media (max-width: 768px) {
+  .app-header { padding: 12px 16px; }
+  .header-content { flex-direction: column; gap: 10px; align-items: flex-start; }
+  .title-group h1 { font-size: 1.3rem; }
+  .city-bar { padding: 0 16px; }
+  .city-tab { padding: 10px 14px; }
+  .city-tab-name { font-size: 0.85rem; }
+  .city-hero { padding: 14px 16px; }
+  .city-hero-inner { flex-direction: column; gap: 12px; align-items: flex-start; }
+  .hero-temp { align-items: flex-start; }
+  .hero-temp-value { font-size: 1.5rem; }
+  .main-content { padding: 16px; }
+  .tab-nav { padding: 8px 16px 0; overflow-x: auto; }
+  .tab-btn { white-space: nowrap; font-size: 0.8rem; padding: 8px 14px; }
+  .prediction-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+}
